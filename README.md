@@ -15,6 +15,7 @@ interrupts
 ---
 
 ### 🚀 Highlights
+*mock dma engine 
 * **Custom Dynamic Linker & ELF Parser:** Engineered in C to resolve symbols and load binaries from scratch.
 * **NUMA-Aware Slab Allocator:** Thread-local cached memory allocator bypassing standard lock contention.
 * **Profile-Guided Binary Optimizer:** Restructures execution paths to slash instruction cache misses.
